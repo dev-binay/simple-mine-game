@@ -41,3 +41,9 @@ button:disabled {
   opacity: 0.5;
   cursor: not-allowed;
 }
+
+.title{
+  text-align: center;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+}
